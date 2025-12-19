@@ -1,14 +1,14 @@
-# Oui lookup
+# OuiLookup
 
 Recherche le fabriquants d'adresse MAC
 
-# ⚙️ Dependance
+## 🚀 Dependance
 
 ```
 ┌─[parrot@parrot]─[~]
 └──╼ $ pip install ouilookup
 ```
-# 👁️ Previsualisation
+## 👁️ Demo
 ```
 _______          _________   _        _______  _______  _                 _______ 
 (  ___  )|\     /|\__   __/  ( \      (  ___  )(  ___  )| \    /\|\     /|(  ____ )
