@@ -19,6 +19,6 @@ by M0rPH3U53
 """
 )
 
-print(OuiLookup().query(input("Entrez une address MAC: ")))
+print(OuiLookup().query(input("Address MAC: ")))
 
 time.sleep(500)
